@@ -32,6 +32,7 @@
     background-color: transparent;
     border: none;
     font-size: 1em;
+    outline: none;
 }
 
 .inputOptions{
@@ -41,6 +42,7 @@
     font-size: 1em;
     font-weight: 600;
     color: rgb(92, 92, 92);
+    outline: none;
 }
 
 .zoomLens{
@@ -269,7 +271,7 @@
 .logIn{
     border: none;
     background-color: black;
-    font-size: 0.8em;
+    font-size: 0.89em;
     font-weight: 600;
     color: aliceblue;
     padding: 8px 40px;
@@ -354,7 +356,7 @@
 
 .imageMain{
     margin: 50px auto;
-    width: 400px;
+    width: 300px;
     object-fit: cover;
     border-radius: 20px;
 }
@@ -362,6 +364,7 @@
 .textContent{
     font-size: 0.8em;
     padding: 0px 30px 0px 30px;
+    text-align: left;
 }
 
 .lastProfileInfo{
@@ -383,6 +386,4 @@
     margin: auto;
     text-align: center;
 }
-
-
 }
