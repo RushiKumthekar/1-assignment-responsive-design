@@ -1,0 +1,388 @@
+*{ 
+    margin: 0px;
+    padding: 0px;
+}
+
+@media (min-width:850px){
+.navHalfFirst{
+    width: 550px;
+    height: 60px;
+    margin: 10px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.navLogo{
+    height: 30px;
+    width: 100px;
+}
+
+.navBar{
+    display: flex;
+    border-radius: 100px;
+    background-color: rgb(241, 241, 241);
+    align-items: center;
+    padding: 5px 10px 5px 0px;
+    gap: 10px;
+}
+
+.inputNav{
+    padding: 13px 60px 13px 18px;
+    background-color: transparent;
+    border: none;
+    font-size: 1em;
+}
+
+.inputOptions{
+    border: none;
+    background-color: transparent;
+    padding: 0px;
+    font-size: 1em;
+    font-weight: 600;
+    color: rgb(92, 92, 92);
+}
+
+.zoomLens{
+    color: white;
+    background-color: rgb(225, 134, 243);
+    padding: 8px;
+    border-radius: 100px;
+    height: 23px;
+    width: 23px;
+}
+
+.mainNav{
+    background-color: rgb(255, 255, 255);
+    margin: 20px 0px 50px 0px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    position: sticky;
+    top: 0;
+
+}
+
+.signUp{
+    border: none;
+    background-color: transparent;
+    font-size: 1em;
+    font-weight: 600;
+    padding: 0px 0px 0px 0px;
+}
+
+.logIn{
+    border: none;
+    background-color: black;
+    font-size: 1em;
+    font-weight: 600;
+    color: aliceblue;
+    padding: 15px 23px;
+    border-radius: 100px;
+    margin: 0px 10px;
+    gap: 10px;
+}
+
+.contentPage{
+    width: 800px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: auto;
+}
+
+.contNav{
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: sticky;
+    top: 80px;
+    padding: 20px 0px;
+}
+
+.imageProf{
+    width: 50px;
+    border-radius: 100px;
+}
+
+.halfProfile{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.halfProfile h2{
+    font-size: 1em;
+}
+
+.halfProfile p{
+    font-size: 0.8em;
+}
+
+
+.secProfile{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.headline{
+    margin: 20px 0px;
+}
+
+.loveLogo{
+    padding: 9px;
+    border: 1px solid rgba(0, 0, 0, 0.459);
+    border-radius: 100px;
+}
+
+.saveLogo{
+    padding: 9px;
+    border: 1px solid rgba(0, 0, 0, 0.459);
+    border-radius: 100px;
+}
+
+.getButton{
+    border: none;
+    background-color: black;
+    font-size: 0.8em;
+    font-weight: 600;
+    color: aliceblue;
+    padding: 15px 23px;
+    border-radius: 100px;
+}
+
+.imageMain{
+    margin: 50px 0px;
+    width: 800px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.textContent{
+    font-size: 1.25em;
+    padding: 0px 0px 0px 30px;
+}
+
+.lastProfileInfo{
+    width: 500px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    margin: 50px auto;
+}
+
+
+.lastTwoProfileInfo{
+    display: flex;
+    gap: 50px;
+}
+
+
+.secondHalf{
+    width: 800px;
+    margin: 20px auto;
+}
+}
+
+@media (max-width:850px){
+.navHalfFirst{
+    width: 350px;
+    height: 60px;
+    margin: 10px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.navHalfSec{
+    width: 350px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background-color: rgb(255, 255, 255);
+}
+
+
+.navLogo{
+    height: 20px;
+    width: 100px;
+}
+
+.navBar{
+    display: flex;
+    border-radius: 100px;
+    background-color: rgb(241, 241, 241);
+    align-items: center;
+    padding: 5px 8px 5px 0px;
+    gap: 10px;
+}
+
+.inputNav{
+    padding: 13px 0px 10px 18px;
+    background-color: transparent;
+    border: none;
+    font-size: 1em;
+}
+
+.inputOptions{
+    border: none;
+    background-color: transparent;
+    padding: 0px;
+    font-size: 1em;
+    font-weight: 600;
+    color: rgb(92, 92, 92);
+    display: none;
+}
+
+.zoomLens{
+    color: white;
+    background-color: rgb(225, 134, 243);
+    padding: 8px;
+    border-radius: 100px;
+    height: 23px;
+    width: 23px;
+}
+
+.mainNav{
+    background-color: rgb(255, 255, 255);
+    margin: 20px 0px 30px 0px;
+    position: sticky;
+    top: 0px;
+    display: flex;
+    align-items: center;
+    padding: 0px 10px;
+
+}
+
+.signUp{
+    border: none;
+    background-color: transparent;
+    font-size: 1em;
+    font-weight: 600;
+    padding: 0px 0px 0px 0px;
+    display: none;
+}
+
+.logIn{
+    border: none;
+    background-color: black;
+    font-size: 0.8em;
+    font-weight: 600;
+    color: aliceblue;
+    padding: 8px 40px;
+    border-radius: 100px;
+    margin: 0px 0px;
+}
+
+.contentPage{
+    width: 500px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: auto;
+
+}
+
+.contNav{
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: sticky;
+    top: 70px;
+    padding: 20px 20px;
+}
+
+.imageProf{
+    width: 50px;
+    border-radius: 100px;
+}
+
+.halfProfile{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.halfProfile h2{
+    font-size: 1em;
+}
+
+.halfProfile p{
+    font-size: 0.8em;
+}
+
+
+.secProfile{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.headline{
+    padding: 0px 10px;
+    margin: 20px 0px;
+}
+
+.headline h2{
+    font-size: 1.25em;
+    text-align: center;
+}
+
+.loveLogo{
+    padding: 9px;
+    border: 1px solid rgba(0, 0, 0, 0.459);
+    border-radius: 100px;
+}
+
+.saveLogo{
+    padding: 9px;
+    border: 1px solid rgba(0, 0, 0, 0.459);
+    border-radius: 100px;
+}
+
+.getButton{
+    border: none;
+    background-color: black;
+    font-size: 0.8em;
+    font-weight: 600;
+    color: aliceblue;
+    padding: 15px 23px;
+    border-radius: 100px;
+}
+
+.imageMain{
+    margin: 50px auto;
+    width: 400px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.textContent{
+    font-size: 0.8em;
+    padding: 0px 30px 0px 30px;
+}
+
+.lastProfileInfo{
+    width: 500px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    margin: 50px auto;
+}
+
+
+.lastTwoProfileInfo{
+    display: flex;
+    gap: 50px;
+}
+
+.secondHalf{
+    margin: auto;
+    text-align: center;
+}
+
+
+}
